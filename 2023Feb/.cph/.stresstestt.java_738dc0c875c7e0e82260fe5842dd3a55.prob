@@ -1,0 +1,1 @@
+{"name":"Local: stresstestt","url":"/home/gan/gan_code/USACO/2023Feb/stresstestt.java","tests":[{"id":1780872108990,"input":"7 0\n1 2\n1 6\n3 5\n3 7\n2 3\n2 4","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/gan/gan_code/USACO/2023Feb/stresstestt.java","group":"local","local":true}

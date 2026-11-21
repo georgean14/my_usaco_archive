@@ -1,0 +1,1 @@
+{"name":"Local: CowAtLarge","url":"/home/gan/gan_code/USACO/2018Jan/CowAtLarge.cpp","tests":[{"id":1772379504715,"input":"7 4\n1 2\n1 3\n3 4\n3 5\n4 6\n5 7\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/gan/gan_code/USACO/2018Jan/CowAtLarge.cpp","group":"local","local":true}

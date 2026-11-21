@@ -1,0 +1,1 @@
+{"name":"Local: StoneGame","url":"/home/gan/gan_code/USACO/2021Feb/StoneGame.cpp","tests":[{"id":1785423918984,"input":"1\n7","output":""},{"id":1785425341392,"input":"6\n3 2 3 2 3 1","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/gan/gan_code/USACO/2021Feb/StoneGame.cpp","group":"local","local":true}

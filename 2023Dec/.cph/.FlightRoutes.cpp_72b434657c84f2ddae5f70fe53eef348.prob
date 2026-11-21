@@ -1,0 +1,1 @@
+{"name":"Local: FlightRoutes","url":"/home/gan/gan_code/USACO/2023Dec/FlightRoutes.cpp","tests":[{"id":1771020961197,"input":"5\n1111\n101\n01\n1","output":""},{"id":1771022317887,"input":"3\n11\n1","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/gan/gan_code/USACO/2023Dec/FlightRoutes.cpp","group":"local","local":true}

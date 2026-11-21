@@ -1,0 +1,5361 @@
+for 13
+for 13
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 2
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 14
+for 14
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 15
+for 15
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 16
+for 16
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 17
+for 17
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 18
+for 18
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 19
+for 19
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 20
+for 20
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 21
+for 21
+adding 0 - 0 to 0
+adding 0 - 1 to 2
+adding 0 - 2 to 2
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 22
+for 22
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 23
+for 23
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 2
+adding 1 - 3 to 2
+adding 1 - 4 to 2
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 24
+for 24
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 2
+adding 1 - 4 to 2
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 25
+for 25
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 2
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 26
+for 26
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 27
+for 27
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 28
+for 28
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 29
+for 29
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 30
+for 30
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 31
+for 31
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 2
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 32
+for 32
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 2
+adding 1 - 3 to 2
+adding 1 - 4 to 2
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 33
+for 33
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 34
+for 34
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 2
+adding 2 - 4 to 2
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 35
+for 35
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 2
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 36
+for 36
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 37
+for 37
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 38
+for 38
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 39
+for 39
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 40
+for 40
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 41
+for 41
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 42
+for 42
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 2
+adding 1 - 4 to 2
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 43
+for 43
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 2
+adding 2 - 4 to 2
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 44
+for 44
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 45
+for 45
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 2
+adding 4 - 4 to 0
+for 46
+for 46
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 47
+for 47
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 48
+for 48
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 49
+for 49
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 50
+for 50
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 51
+for 51
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 52
+for 52
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 2
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 53
+for 53
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 2
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 54
+for 54
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 2
+adding 4 - 4 to 0
+for 55
+for 55
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 56
+for 56
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 57
+for 57
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 58
+for 58
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 59
+for 59
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 60
+for 60
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 61
+for 61
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 62
+for 62
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 63
+for 63
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 64
+for 64
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 65
+for 65
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 66
+for 66
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 67
+for 67
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 68
+for 68
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 69
+for 69
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 70
+for 70
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 71
+for 71
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 72
+for 72
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 73
+for 73
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 74
+for 74
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 75
+for 75
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 76
+for 76
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 77
+for 77
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 78
+for 78
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 79
+for 79
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 80
+for 80
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 81
+for 81
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 82
+for 82
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 83
+for 83
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 84
+for 84
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 85
+for 85
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 86
+for 86
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 87
+for 87
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 88
+for 88
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 89
+for 89
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 90
+for 90
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 91
+for 91
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 92
+for 92
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 93
+for 93
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 94
+for 94
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 95
+for 95
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 96
+for 96
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 97
+for 97
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 98
+for 98
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 99
+for 99
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 100
+for 100
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 101
+for 101
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 102
+for 102
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 103
+for 103
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 104
+for 104
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 105
+for 105
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 106
+for 106
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 107
+for 107
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 108
+for 108
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 109
+for 109
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 110
+for 110
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 111
+for 111
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 112
+for 112
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 113
+for 113
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 114
+for 114
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 115
+for 115
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 116
+for 116
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 117
+for 117
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 118
+for 118
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 119
+for 119
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 120
+for 120
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 121
+for 121
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 122
+for 122
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 123
+for 123
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 2
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 124
+for 124
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 125
+for 125
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 126
+for 126
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 127
+for 127
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 128
+for 128
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 129
+for 129
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 130
+for 130
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 131
+for 131
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 132
+for 132
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 133
+for 133
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 134
+for 134
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 135
+for 135
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 136
+for 136
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 137
+for 137
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 138
+for 138
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 139
+for 139
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 140
+for 140
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 141
+for 141
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 142
+for 142
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 143
+for 143
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 144
+for 144
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 145
+for 145
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 146
+for 146
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 147
+for 147
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 148
+for 148
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 149
+for 149
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 150
+for 150
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 151
+for 151
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 152
+for 152
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 153
+for 153
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 154
+for 154
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 155
+for 155
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 156
+for 156
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 157
+for 157
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 158
+for 158
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 159
+for 159
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 160
+for 160
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 161
+for 161
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 162
+for 162
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 163
+for 163
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 164
+for 164
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 165
+for 165
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 166
+for 166
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 167
+for 167
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 168
+for 168
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 169
+for 169
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 170
+for 170
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 171
+for 171
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 172
+for 172
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 173
+for 173
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 174
+for 174
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 175
+for 175
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 176
+for 176
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 177
+for 177
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 178
+for 178
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 179
+for 179
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 180
+for 180
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 181
+for 181
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 182
+for 182
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 183
+for 183
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 184
+for 184
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 185
+for 185
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 186
+for 186
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 187
+for 187
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 188
+for 188
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 189
+for 189
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 190
+for 190
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 191
+for 191
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 192
+for 192
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 193
+for 193
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 194
+for 194
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 195
+for 195
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 196
+for 196
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 197
+for 197
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 198
+for 198
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 199
+for 199
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 200
+for 200
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 201
+for 201
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 202
+for 202
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 203
+for 203
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 204
+for 204
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 205
+for 205
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 206
+for 206
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 207
+for 207
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 208
+for 208
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 209
+for 209
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 210
+for 210
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 211
+for 211
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 212
+for 212
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 213
+for 213
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 2
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 214
+for 214
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 215
+for 215
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 216
+for 216
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 217
+for 217
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 218
+for 218
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 219
+for 219
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 220
+for 220
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 221
+for 221
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 222
+for 222
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 223
+for 223
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 224
+for 224
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 225
+for 225
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 226
+for 226
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 227
+for 227
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 228
+for 228
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 229
+for 229
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 230
+for 230
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 231
+for 231
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 232
+for 232
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 233
+for 233
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 234
+for 234
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 2
+adding 1 - 4 to 2
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 235
+for 235
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 2
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 236
+for 236
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 237
+for 237
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 238
+for 238
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 239
+for 239
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 240
+for 240
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 241
+for 241
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 242
+for 242
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 243
+for 243
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 244
+for 244
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 245
+for 245
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 2
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 246
+for 246
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 247
+for 247
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 248
+for 248
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 249
+for 249
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 250
+for 250
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 251
+for 251
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 252
+for 252
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 253
+for 253
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 254
+for 254
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 255
+for 255
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 256
+for 256
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 257
+for 257
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 258
+for 258
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 259
+for 259
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 260
+for 260
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 261
+for 261
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 262
+for 262
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 263
+for 263
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 264
+for 264
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 265
+for 265
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 266
+for 266
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 267
+for 267
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 268
+for 268
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 269
+for 269
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 270
+for 270
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 271
+for 271
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 272
+for 272
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 273
+for 273
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 274
+for 274
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 275
+for 275
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 276
+for 276
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 277
+for 277
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 278
+for 278
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 279
+for 279
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 280
+for 280
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 281
+for 281
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 282
+for 282
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 283
+for 283
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 284
+for 284
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 285
+for 285
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 286
+for 286
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 287
+for 287
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 288
+for 288
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 289
+for 289
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 290
+for 290
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 291
+for 291
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 292
+for 292
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 293
+for 293
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 294
+for 294
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 295
+for 295
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 296
+for 296
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 297
+for 297
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 298
+for 298
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 299
+for 299
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 300
+for 300
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 301
+for 301
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 302
+for 302
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 303
+for 303
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 304
+for 304
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 305
+for 305
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 306
+for 306
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 307
+for 307
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 308
+for 308
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 309
+for 309
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 310
+for 310
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 311
+for 311
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 312
+for 312
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 2
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 313
+for 313
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 314
+for 314
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 315
+for 315
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 316
+for 316
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 317
+for 317
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 318
+for 318
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 319
+for 319
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 320
+for 320
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 321
+for 321
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 2
+adding 0 - 3 to 2
+adding 0 - 4 to 2
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 322
+for 322
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 323
+for 323
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 324
+for 324
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 2
+adding 1 - 4 to 2
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 325
+for 325
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 2
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 326
+for 326
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+for 327
+for 327
+adding 0 - 0 to 0
+adding 0 - 1 to 0
+adding 0 - 2 to 0
+adding 0 - 3 to 0
+adding 0 - 4 to 0
+adding 1 - 1 to 0
+adding 1 - 2 to 0
+adding 1 - 3 to 0
+adding 1 - 4 to 0
+adding 2 - 2 to 0
+adding 2 - 3 to 0
+adding 2 - 4 to 0
+adding 3 - 3 to 0
+adding 3 - 4 to 0
+adding 4 - 4 to 0
+querying 0 and 1
+2
+querying 0 and 2
+14
+querying 1 and 4
+22

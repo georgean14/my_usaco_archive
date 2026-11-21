@@ -1,0 +1,1 @@
+{"name":"Local: APieForAPie","url":"/home/gan/gan_code/USACO/2017Dec/APieForAPie.cpp","tests":[{"id":1768666211443,"input":"2 1\n1 1\n5 0\n4 2\n1 4","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/gan/gan_code/USACO/2017Dec/APieForAPie.cpp","group":"local","local":true}

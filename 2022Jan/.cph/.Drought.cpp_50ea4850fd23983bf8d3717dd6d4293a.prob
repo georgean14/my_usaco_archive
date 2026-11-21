@@ -1,0 +1,1 @@
+{"name":"Local: Drought","url":"/home/gan/gan_code/USACO/2022Jan/Drought.cpp","tests":[{"id":1775442470445,"input":"4\n6 8 5 9","output":""},{"id":1775443350523,"input":"3\n9 11 7","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/gan/gan_code/USACO/2022Jan/Drought.cpp","group":"local","local":true}

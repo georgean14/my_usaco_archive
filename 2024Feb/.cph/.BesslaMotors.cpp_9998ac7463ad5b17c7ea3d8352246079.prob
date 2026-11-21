@@ -1,0 +1,1 @@
+{"name":"Local: BesslaMotors","url":"/home/gan/gan_code/USACO/2024Feb/BesslaMotors.cpp","tests":[{"id":1788715230017,"input":"4 3 2 100 2\n1 2 1\n2 3 100\n1 4 10\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/gan/gan_code/USACO/2024Feb/BesslaMotors.cpp","group":"local","local":true}
