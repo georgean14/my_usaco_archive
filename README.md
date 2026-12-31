@@ -1,0 +1,1 @@
+a collection of my usaco practice problems and contest submissions over the past two years, organized by contest date. some solutions are probably incomplete or incorrect. i've kept them here as a record of my progress in competitive programming.
